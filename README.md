@@ -1,6 +1,8 @@
-# Style Transfer Project
+# Style Transfer Project (基于 VGG19 的风格迁移)
 
-This project implements a style transfer application that allows users to upload an image and apply a specific artistic style to it, using a pre-trained VGG19 model. The application is built with a Flask (or FastAPI) backend and a Vue.js frontend.
+This project implements a style transfer application that allows users to upload an image and apply a specific artistic style to it (e.g., Van Gogh's Starry Night), using a pre-trained VGG19 model.
+
+本项目实现了一个基于 VGG19 模型的风格迁移应用，用户可以上传图片并将其转换为特定艺术风格（如梵高星空）。
 
 ## Features
 
@@ -47,6 +49,14 @@ style-transfer-project
 │   └── vite.config.js        # Vite configuration for building the frontend
 ├── docker-compose.yml         # Docker configuration for multi-container application
 └── README.md                  # Project documentation
+```
+
+## 🚀 Quick Start (快速开始)
+
+### 1. Clone the repository (克隆项目)
+```bash
+git clone https://github.com/woaiwang/style-transfer-project.git
+cd style-transfer-project
 ```
 
 ## Installation
