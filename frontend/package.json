@@ -1,0 +1,23 @@
+{
+  "name": "style-transfer-project",
+  "version": "1.0.0",
+  "description": "A style transfer application using VGG19 model.",
+  "main": "src/main.js",
+  "scripts": {
+    "serve": "vite",
+    "build": "vite build",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "vue": "^3.2.0",
+    "axios": "^0.21.1",
+    "vue-router": "^4.0.0"
+  },
+  "devDependencies": {
+    "vite": "^2.0.0",
+    "eslint": "^7.0.0",
+    "eslint-plugin-vue": "^7.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

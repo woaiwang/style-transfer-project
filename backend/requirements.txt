@@ -1,0 +1,10 @@
+flask
+flask-cors
+numpy
+scipy
+pillow
+torch
+torchvision
+requests
+uvicorn
+python-multipart

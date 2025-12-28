@@ -1,0 +1,22 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略大模型文件 (GitHub 传不上去)
+backend/models/*.mat
+
+# 忽略生成的输出图片和临时输入
+backend/static/output/*
+backend/static/input/*
+backend/static/test_input/*
+backend/static/test_output/*
+
+# 保留 .gitkeep (如果文件夹是空的但你想保留文件夹结构)
+!backend/static/output/.gitkeep
+
+# 忽略前端依赖 (如果有)
+frontend/node_modules/
+frontend/dist/
+
+# 忽略系统文件
+.DS_Store
